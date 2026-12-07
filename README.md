@@ -1,2 +1,3 @@
-# Byte-AI
-Cloud AI coding assistant for Windows with projects, Git integration, MCP plugins, skills, automation, and a modern desktop interface.
+# Byte AI
+
+Byte AI is a desktop AI coding assistant for Windows that connects to cloud models and supports projects, Git workflows, MCP integrations, skills, automation, and local file workspaces.
